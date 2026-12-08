@@ -17,6 +17,8 @@ Here are some ideas to get you started:
 
 Computer Engineering @ UofM
 
+🌐 Personal website: [junoyyan.github.io](https://junoyyan.github.io/)
+
 ![GitHub Streak](https://streak-stats.demolab.com?user=JunoYYan&ring=7EDDCF&fire=7EDDCF)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=JunoYYan&color=blue)
