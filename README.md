@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋, I'm Juno Yan
 
 <!--
 **JunoYYan/JunoYYan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Computer Engineering @ UofM
+
+![GitHub Streak](https://streak-stats.demolab.com?user=JunoYYan&ring=7EDDCF&fire=7EDDCF)
+
+![Profile Views](https://komarev.com/ghpvc/?username=JunoYYan&color=blue)
